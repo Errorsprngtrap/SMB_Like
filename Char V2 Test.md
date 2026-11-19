@@ -1,10 +1,10 @@
 --Rework gain of Currency every 30 sec (50)
 --starter character (15) (snowdin)
-- [x] swap sans : free [[Swap Sans]]
-- [x] nega sans : 300 love  / phase2 12 000  [[Negatale Sans]]
-- [x] Pacifist Sans : 700 [[Pacifist Sans]]
+- [ ] swap sans : free [[Swap Sans]]
+- [ ] nega sans : 300 love  / phase2 12 000  [[Negatale Sans]]
+- [ ] Pacifist Sans : 700 [[Pacifist Sans]]
 - [ ] Pacifist Fell : 1 000 [[Pacifist Fell Sans]]
-- [x] horror sans : 1 500 / 3 500  for dying slowly  [[Horror sans]]
+- [ ] horror sans : 1 500 / 3 500  for dying slowly  [[Horror sans]]
 - [ ] sans : 2 000 / phase 2: 2 000 [[Sans]]
 - [ ] limbo : 2 500  [[LimboSans]]
 - [ ] very weak dust : 3 500 [[Very weak dust sans]]
@@ -20,8 +20,7 @@
 - [ ] Decadent society : 24 500
 - [ ] negative sans : 26 000 [[negative sans]]
 
---void character (13) (waterfall)
-- [ ] spycopath sans : 28 500
+--void character (12) (waterfall)
 - [ ] venom sans : 32 000
 - [ ] photonegative : 36 000
 - [ ] Hardtale : 40 000
