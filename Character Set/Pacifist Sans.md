@@ -10,8 +10,8 @@ passive :
 	Defense ? : Attack Bypass Def
 	Evy drinker : Every minute you have 1 chance out of 10 to get a ketchup bottle
 ### ***Attack :***
-1. [x] Spammy Bone : send bone that stick out from the floor infront of him every .2 sec for 1.4 sec
-2. [x] Slow Blue : send a very very slow and long blue bone
+1. [ ] Spammy Bone : send bone that stick out from the floor infront of him every .2 sec for 1.4 sec
+2. [ ] Slow Blue : send a very very slow and long blue bone
 3. [x] ketchup regen 2 dodge or 20 hp
 4. [x] drop the ketchup (can be hold) : you drop ketchup around where you click as long as its in range and create an explosion of ketchup puddles
 5. [x] Stop Sign (unlocked when all dodge are used ) :

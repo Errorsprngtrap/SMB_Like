@@ -1,7 +1,7 @@
 --Rework gain of Currency every 30 sec (50)
 --starter character (15) (snowdin)
 - [x] swap sans : free [[Swap Sans]]
-- [ ] nega sans : 300 love  / phase2 12 000  [[Negatale Sans]]
+- [ ] nega sans : 300 love  / phase2 12 000  [[Character Set/Negatale Sans]]
 - [ ] Pacifist Fell : ????
 - [ ] Pacifist Sans : ??????
 - [ ] horror sans : 700 / 1 500  for dying slowly  [[Horror sans]]

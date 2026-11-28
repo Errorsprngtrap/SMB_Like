@@ -1,27 +1,25 @@
 --Rework gain of Currency every 30 sec (50)
 --starter character (15) (snowdin)
-- [ ] swap sans : free [[Swap Sans]]
-- [ ] nega sans : 300 love  / phase2 12 000  [[Negatale Sans]]
-- [ ] Pacifist Sans : 700 [[Pacifist Sans]]
-- [ ] Pacifist Fell : 1 000 [[Pacifist Fell Sans]]
-- [ ] horror sans : 1 500 / 3 500  for dying slowly  [[Horror sans]]
-- [ ] sans : 2 000 / phase 2: 2 000 [[Sans]]
-- [ ] limbo : 2 500  [[LimboSans]]
-- [ ] very weak dust : 3 500 [[Very weak dust sans]]
+- [ ] swap sans : free [[UnderSwap Sans]]
+- [ ] nega sans : 300 love  / phase2 12 000  
+- [ ] Pacifist Sans : 700 
+- [ ] Pacifist Fell : 1 000 
+- [ ] horror sans : 1 500 / 3 500  for dying slowly  
+- [ ] sans : 2 000 / phase 2: 2 000 
+- [ ] limbo : 2 500  
+- [ ] very weak dust : 3 500 
 - [ ] Mafiatale sans : 5 500
-- [ ] Inverted Fate Sans : 8 500 [[InvertedFate Sans]]
-- [ ] Fell Sans : 10 000 / phase2 4000 [[Fell Sans]]
-- [ ] neutral : 12 500 / phase2 dt mode 4500 [[Neutral run]]
-- [ ] Outer : 15 000 [[Outer Sans]]
+- [ ] Inverted Fate Sans : 8 500 
+- [ ] Fell Sans : 10 000 / phase2 14 000 
+- [ ] neutral : 12 500 / phase2 dt mode 4500 
+- [ ] Outer : 15 000 
 - [ ] Science Sans : 16 500
 - [ ] king sans : 18 000
 - [ ] ruin snow dust : 20 000 
-- [ ] fresh : 22 000 / phase 2 59 000
-- [ ] Decadent society : 24 500
-- [ ] negative sans : 26 000 [[negative sans]]
+- [ ] fresh : 23 000 / phase 2 59 000
+- [ ] negative sans : 26 000 
 
 --void character (12) (waterfall)
-- [ ] venom sans : 32 000
 - [ ] photonegative : 36 000
 - [ ] Hardtale : 40 000
 - [ ] hotland core dust : 52 000 
@@ -31,10 +29,11 @@
 - [ ] Delta Sans : 80 000 / phase 2 90 000
 - [ ] cross : 90 000 / phase 2 105 000
 - [ ] Helltale Sans : 100 000
-- [ ] killer : 120 666 
-- [ ] epic sans : 160 000
-- [ ] virus / antivirus : 200 000 
-- [ ] abyss : 250 000
+- [ ] virus / antivirus : 120 666
+- [ ] abyss : 160 000
+- [ ] killer :  200 000 
+- [ ] epic sans : 250 000
+
 
 --anti void (6) (hotland)
 - [ ] nightmare / dream : 320 000
@@ -44,14 +43,12 @@
 - [ ] error: 550 000
 - [ ] reaper : 600 000
 
---Null character (7) (j hall)
-- [ ] alpha : 680 000
-- [ ] anti corrupt : 750 000
-- [ ] corruption :  800 000
-- [ ] king multiverse : 850 000
-- [ ] infected : 900 000
-- [ ] omni : 940 000
-- [ ] error 404 : 970 000
+resety at 660k and increase price for each reset you will need to do a boss fight first for the first reset its reaper
+reset 2 is underworld sans
+reset 3 is dustbeef
+reset 4 no more deal chara
+
+to acces true reste you nedd 6 reset and will figth locked in error he will summon boss from tiem to time that when you free them will hedlp you be aware the figth is hard 
 
 --Reset 1 gain of Currency every 30 sec (75) (more sanses)
 - [ ] Little Sans : free
@@ -62,9 +59,8 @@
 - [ ] fellswap sans :  
 - [ ] swapfell sans : 
 - [ ] OuterFell :
-- [ ] sanes : 
-- [ ] Party Rock Sans
 - [ ] DanceTale Sans
+- [ ] Blueberror
 - [ ] crossbone: 
 - [ ] extreme fell :
 - [ ] echo sans : 
@@ -72,13 +68,11 @@
 - [ ] RevertDust Sans : 
 - [ ] Ocean sans :
 - [ ] Distrust :  / phase2 :  / phase 3 :  / phase 4 : 
-- [ ] Underworld Sans :
 - [ ] Paperjam : 
-- [ ] True Cross : 
-- [ ] True Fatal : 
+- [ ] royal guard cross : 
+- [ ] Underworld Sans :
 
 --Reset 2 gain of Currency every 30 sec (100) (paps and duo)
-- [ ] LittleSwap papyrus : 
 - [ ] Papyrus :
 - [ ] Pacifist swap paps :
 - [ ] Dancetale Papyrus :
@@ -91,7 +85,6 @@
 - [ ] OuterSwap Papyrus:
 - [ ] FellSwap (red) Papyrus :
 - [ ] bad time duo :  / phase 2 : 
-- [ ]  spycopath papyrus : 
 - [ ] dustswap papyrus (ut) : 
 - [ ] fell duo :  / phase 2 : 
 - [ ] ts papyrus :  / phase 2 :  
@@ -103,9 +96,8 @@
 - [ ] SwapDust Papyrus :
 - [ ] afterswap Papyrus : 
 - [ ] revenge :  / phase 2 : 
-- [ ] dustbelief papyrus : 
 - [ ] KillerSwap papyrus (molotov mode) : 
-- [ ] errorswap papyrus : 
+- [ ] dustbelief papyrus : 
 
 --reset 3 gain of Currency every 30 sec (125) (chara and trio = some other shit)
 - [ ] titr : 
@@ -126,20 +118,19 @@
 - [ ] SpongeSwap Bob
 - [ ]  Undertoad Mario : 
 - [ ] Gameboy snas : 
+- [ ] Freddy world snas
 - [ ] henry stickmin : 
 - [ ] dust trio : 
 - [ ] Murder : 
 - [ ] hardmode sans (the goat) : 
-- [ ] insanity /2/3: 
-- [ ] errorshift chara : 
-- [ ] error time trio :  
+- [ ] insanity /2/3:  
 - [ ] BlueScreen : 
-- [ ] ErrorDust!Sans : 
+- [ ] no more deal chara : 
+
 
 --reset 4 gain of Currency every 30 sec (150) (mostly the op shit )
 - [ ] LB :  / phase 2 :  / phase 3 : 
 - [ ] gt gaster 
-- [ ] space sans
 - [ ] smx :  / phase 2 :  / phase 3 :  / phase 4 :  / phase 5 :   / phase 6 
 - [ ] Dusttrust Sans : / phase 2 :  / phase 3 :  / phase 4 : 
 - [ ] HyperDust Sans
@@ -150,21 +141,18 @@
 - [ ] X Gaster : 
 - [ ] SMX last run :  / phase 2 :   / phase 3 : 
 - [ ] Color sans
-- [ ] PowerFull Error : 
 - [ ] Nightmare(Mode) Sans (From Indie Cross)
 
 --True Reset Characters
-- [ ] Powerful Cross Sans : 
-- [ ] True BlueScreen Sans : 
-- [ ] Powerful Fatal Error : 
-- [ ] Final Virus 404 : 
-- [ ] Final Error Sans : 
-- [ ] True Omnipotent Sans : 
-- [ ] Fatal Corruption : 
+- [ ] Locked In Error : 
+- [ ] Mew Mew
+- [ ] Asriel
+- [ ] XMug
+- [ ]  batman us papyrus with a lightsavber 
 - [ ] Littletale god
 
 --gamepass idea 
-- [ ] red
+- [ ] red + chaser maybe i need to get mor einfo on it
 - [ ] abobination gamepass : sixbone + possesion
 
  --badge
@@ -184,6 +172,4 @@
 - [ ] error papyrus
  
 secret char :
-batman us papyrus with a lightsavber 
 grandpa semi
-XMug
