@@ -148,7 +148,7 @@ to acces true reste you nedd 6 reset and will figth locked in error he will summ
 - [ ] Mew Mew
 - [ ] Asriel
 - [ ] XMug
-- [ ]  batman us papyrus with a lightsavber 
+- [ ] batman us papyrus with a lightsavber 
 - [ ] Littletale god
 
 --gamepass idea 
