@@ -16,6 +16,7 @@ mode 1: 6 poles rise up in area in front of you kinda randomly and bones start a
 
 mode 2: manual poles let you place up to 8 poles that have hp they dont damage but can be used to make your bone bounces
 
+(note when boen bounce they reorientate toward ennemy)
 Tacos : 
 heal your hp and give ya back one dodge
 
