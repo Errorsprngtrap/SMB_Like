@@ -1,13 +1,16 @@
 --Rework gain of Currency every 30 sec (50)
---starter character (15) (snowdin)
+
+--ruin (starter character) 8
 - [ ] swap sans : free [[UnderSwap Sans]]
 - [ ] nega sans : 300 love  / phase2 12 000  [[NewCharacterSet/Negatale Sans|Negatale Sans]]
 - [ ] Pacifist Sans : 700 [[NewCharacterSet/Pacifist Sans|Pacifist Sans]]
-- [ ] Pacifist Fell : 1 000 
+- [ ] Pacifist Fell : 1 000 [[PacifistFell Sans]]
 - [ ] horror sans : 1 500 / 3 500  for dying slowly  
 - [ ] sans : 2 000 / phase 2: 2 000 
 - [ ] limbo : 2 500  
 - [ ] very weak dust : 3 500 
+
+--snowdin (not so starter anymore) 8
 - [ ] Mafiatale sans : 5 500
 - [ ] Inverted Fate Sans : 8 500 
 - [ ] Fell Sans : 10 000 / phase2 14 000 
@@ -16,15 +19,17 @@
 - [ ] Science Sans : 16 500
 - [ ] king sans : 18 000
 - [ ] ruin snow dust : 20 000 
+
+--Waterfall (the grinding continues) 7
 - [ ] fresh : 23 000 / phase 2 59 000
 - [ ] negative sans : 26 000 
-
---void character (12) (waterfall)
 - [ ] photonegative : 36 000
 - [ ] Hardtale : 40 000
-- [ ] hotland core dust : 52 000 
-- [ ] Altertale toriel : 56 500
+- [ ] Altertale toriel : 52 000  
+- [ ] hotland core dust : 56 500
 - [ ] aftertale sans : 62 500
+
+--Hotland Core (Enigmatic strength) 8
 - [ ] Glitchtale sans : 75 000 / phase 2 88 000
 - [ ] Delta Sans : 80 000 / phase 2 90 000
 - [ ] cross : 90 000 / phase 2 105 000
@@ -34,8 +39,7 @@
 - [ ] killer :  200 000 
 - [ ] epic sans : 250 000
 
-
---anti void (6) (hotland)
+--corridor (6)
 - [ ] nightmare / dream : 320 000
 - [ ] shattered dream : 380 000
 - [ ] fatal error : 450 000
