@@ -5,7 +5,7 @@
 - [ ] nega sans : 300 love  / phase2 12 000  [[NewCharacterSet/Negatale Sans|Negatale Sans]]
 - [ ] Pacifist Sans : 700 [[NewCharacterSet/Pacifist Sans|Pacifist Sans]]
 - [ ] Pacifist Fell : 1 000 [[PacifistFell Sans]]
-- [ ] horror sans : 1 500 / 3 500  for dying slowly  
+- [ ] horror sans : 1 500 / 3 500  for dying slowly  [[Horror sans WIP]]
 - [ ] sans : 2 000 / phase 2: 2 000 
 - [ ] limbo : 2 500  
 - [ ] very weak dust : 3 500 
