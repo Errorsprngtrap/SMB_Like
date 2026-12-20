@@ -14,9 +14,9 @@ a simple rush of bone (bone can bounce twice on bonepole , bonewall opponent shi
 bonepole:
 mode 1: 6 poles rise up in area in front of you kinda randomly and bones start appearing and bouncing between them (each bounce increase there speed and damage)
 
-mode 2: manual poles let you place up to 8 poles that have hp they dont damage but can be used to make your bone bounces
+mode 2: manual poles let you place up to 8 poles that have hp they dont damage but can be used to make your bone bounces (they move after a bit)
 
-(note when boen bounce they reorientate toward ennemy)
+(note when bone bounce they reorientate toward ennemy)
 Tacos : 
 heal your hp and give ya back one dodge
 
